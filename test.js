@@ -7,3 +7,7 @@ function greet() {
 }
 
 greet()
+
+function newFeatureAdd(){
+    console.log("this is new feature");
+}
